@@ -1,0 +1,298 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Personality Results</title>
+<style>
+body {
+  margin:0;
+  font-family:Inter,sans-serif;
+  background:#fafaf9;
+  color:#111827;
+}
+.page {
+  width:min(1100px, calc(100% - 32px));
+  margin:0 auto;
+  padding:40px 0;
+}
+.hero,.card {
+  background:white;
+  border-radius:24px;
+  padding:28px;
+  box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+.hero { margin-bottom:24px; }
+.grid {
+  display:grid;
+  gap:24px;
+}
+.summary {
+  grid-template-columns:repeat(3,1fr);
+}
+.content {
+  grid-template-columns:1fr 1fr;
+  margin-top:24px;
+}
+.stat-value {
+  font-size:42px;
+  font-weight:800;
+}
+.chart {
+  display:flex;
+  align-items:flex-end;
+  gap:18px;
+  min-height:300px;
+}
+.chart-item {
+  flex:1;
+  text-align:center;
+}
+.chart-bar-wrap {
+  height:240px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+}
+.chart-bar {
+  width:60px;
+  border-radius:16px 16px 6px 6px;
+}
+.chart-label {
+  margin-top:12px;
+  font-weight:600;
+}
+.chart-value {
+  color:#6b7280;
+}
+.dimension-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+.dimension {
+  background:#f9fafb;
+  padding:18px;
+  border-radius:18px;
+}
+.dimension-value {
+  font-size:34px;
+  font-weight:800;
+}
+.dimension-label {
+  color:#6b7280;
+}
+.meter {
+  margin-top:8px;
+  height:8px;
+  background:#e5e7eb;
+  border-radius:999px;
+  overflow:hidden;
+}
+.meter span {
+  display:block;
+  height:100%;
+  background:linear-gradient(90deg,#f97316,#ec4899);
+}
+.heatmap {
+  margin-top:24px;
+}
+.heat-row {
+  display:grid;
+  grid-template-columns:150px repeat(4,1fr);
+  gap:10px;
+  margin-bottom:10px;
+}
+.heat-cell {
+  background:#f9fafb;
+  padding:16px;
+  border-radius:14px;
+  text-align:center;
+  font-weight:700;
+}
+.chip {
+  display:inline-block;
+  padding:8px 12px;
+  border-radius:999px;
+  background:#f3f4f6;
+  font-weight:600;
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<section class="hero">
+  <h1>Fruit Personality Results</h1>
+  <p>Anonymous aggregate dashboard based on the latest dataset.</p>
+</section>
+
+<section class="grid summary">
+  <div class="card">
+    <div class="stat-value">19</div>
+    <div>Total submissions</div>
+  </div>
+
+  <div class="card">
+    <div class="stat-value">🍊 Orange</div>
+    <div>Most common fruit (5)</div>
+  </div>
+
+  <div class="card">
+    <div class="stat-value">Emotion</div>
+    <div>Strongest average dimension (62.8)</div>
+  </div>
+</section>
+
+<section class="grid content">
+  <div class="card">
+    <h2>Fruit distribution</h2>
+    <div class="chart">
+      
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:240px;background:#f97316"></div>
+      </div>
+      <div class="chart-label">🍊 Orange</div>
+      <div class="chart-value">5</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:192px;background:#8b5cf6"></div>
+      </div>
+      <div class="chart-label">🍇 Grapes</div>
+      <div class="chart-value">4</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:192px;background:#ec4899"></div>
+      </div>
+      <div class="chart-label">🍉 Watermelon</div>
+      <div class="chart-value">4</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:96px;background:#ef4444"></div>
+      </div>
+      <div class="chart-label">🍎 Apple</div>
+      <div class="chart-value">2</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:48px;background:#22c55e"></div>
+      </div>
+      <div class="chart-label">🥝 Kiwi</div>
+      <div class="chart-value">1</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:48px;background:#f43f5e"></div>
+      </div>
+      <div class="chart-label">🍓 Strawberry</div>
+      <div class="chart-value">1</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:48px;background:#f59e0b"></div>
+      </div>
+      <div class="chart-label">🥭 Mango</div>
+      <div class="chart-value">1</div>
+    </div>
+    
+    <div class="chart-item">
+      <div class="chart-bar-wrap">
+        <div class="chart-bar" style="height:48px;background:#eab308"></div>
+      </div>
+      <div class="chart-label">🍌 Banana</div>
+      <div class="chart-value">1</div>
+    </div>
+    
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Average dimensions</h2>
+    <div class="dimension-grid">
+      
+    <div class="dimension">
+      <div class="dimension-value">60.7</div>
+      <div class="dimension-label">Social</div>
+      <div class="meter"><span style="width:60.7%"></span></div>
+    </div>
+    
+    <div class="dimension">
+      <div class="dimension-value">48.7</div>
+      <div class="dimension-label">Novelty</div>
+      <div class="meter"><span style="width:48.7%"></span></div>
+    </div>
+    
+    <div class="dimension">
+      <div class="dimension-value">62.8</div>
+      <div class="dimension-label">Emotion</div>
+      <div class="meter"><span style="width:62.8%"></span></div>
+    </div>
+    
+    <div class="dimension">
+      <div class="dimension-value">54.5</div>
+      <div class="dimension-label">Structure</div>
+      <div class="meter"><span style="width:54.5%"></span></div>
+    </div>
+    
+    </div>
+  </div>
+</section>
+
+<section class="card heatmap">
+  <h2>Fruit profiles by dimension</h2>
+  
+    <div class="heat-row">
+      <div><span class="chip">🍊 Orange</span></div>
+      <div class="heat-cell">73.6</div><div class="heat-cell">58.8</div><div class="heat-cell">66</div><div class="heat-cell">39.8</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🍇 Grapes</span></div>
+      <div class="heat-cell">47</div><div class="heat-cell">48</div><div class="heat-cell">53</div><div class="heat-cell">65.8</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🍉 Watermelon</span></div>
+      <div class="heat-cell">69.5</div><div class="heat-cell">41.8</div><div class="heat-cell">73.2</div><div class="heat-cell">52.2</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🍎 Apple</span></div>
+      <div class="heat-cell">36</div><div class="heat-cell">33</div><div class="heat-cell">43</div><div class="heat-cell">85.5</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🥝 Kiwi</span></div>
+      <div class="heat-cell">48</div><div class="heat-cell">71</div><div class="heat-cell">50</div><div class="heat-cell">48</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🍓 Strawberry</span></div>
+      <div class="heat-cell">78</div><div class="heat-cell">35</div><div class="heat-cell">91</div><div class="heat-cell">44</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🥭 Mango</span></div>
+      <div class="heat-cell">66</div><div class="heat-cell">69</div><div class="heat-cell">64</div><div class="heat-cell">38</div>
+    </div>
+    
+    <div class="heat-row">
+      <div><span class="chip">🍌 Banana</span></div>
+      <div class="heat-cell">55</div><div class="heat-cell">31</div><div class="heat-cell">68</div><div class="heat-cell">64</div>
+    </div>
+    
+</section>
+
+</main>
+</body>
+</html>
